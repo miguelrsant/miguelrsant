@@ -1,5 +1,3 @@
-<!-- Perfil gerado a partir do design system do portfólio (miguelrsant.com.br). -->
-
 <a href="https://miguelrsant.com.br/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
@@ -12,7 +10,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor Full Stack em Franca/SP. Hoje trabalho com Python em sistemas ERP na Di Fiorenna Indústria Cosmética. Antes de programar, trabalhei com supply chain, então gosto de código que resolve problema real de operação: já levei relatórios de 3h30 para 25 s e uma suíte de testes de 10 min para 1,28 s.
+Sou desenvolvedor full stack de Franca (SP). Trabalho com Python, APIs e automação. Também crio sites interativos com React, Next.js e three.js, explorando animação, 3D e narrativa. Minha experiência em supply chain me aproximou de projetos que automatizam rotinas e simplificam a operação.
 
 ## Projetos em destaque
 
@@ -22,7 +20,14 @@ Sou desenvolvedor Full Stack em Franca/SP. Hoje trabalho com Python em sistemas 
 | [dentro-da-ansiedade](https://github.com/miguelrsant/dentro-da-ansiedade) · [demo](https://dentro-da-ansiedade.vercel.app) | Site narrativo em 3D sobre ansiedade: 16 cenas que avançam com a rolagem, do despertador ao pedido de ajuda | three.js, React, Vite |
 | [tinta-e-montanha](https://github.com/miguelrsant/tinta-e-montanha) · [demo](https://tinta-e-montanha.vercel.app) | A história do Kasato Maru em pintura a tinta e música, com tudo gerado por código | React, Canvas 2D, Web Audio |
 | [casa_3d](https://github.com/miguelrsant/casa_3d) · [demo](https://casa-3d-woad.vercel.app) | Casa Brisa: uma planta baixa que vira casa 3D conforme você rola a página | three.js, TypeScript, GSAP |
+| [arqATLAS](https://github.com/miguelrsant/architect) · [demo](https://arqatlas-theta.vercel.app) | Atlas ilustrado sobre como se imagina, projeta e habita uma cidade | Next.js, TypeScript |
+| [O Olho da Criação](https://github.com/miguelrsant/olho-da-criacao) · [demo](https://olho-da-criacao.vercel.app) | Afrescos de Michelangelo reimaginados com milhares de letras | React, WebGL2, GSAP |
+| [API de tarefas](https://github.com/miguelrsant/desafio-backend) | API REST com JWT, PostgreSQL, testes de integração e interface web | Python, Django REST Framework |
 
 ## Contato
 
 [Portfólio](https://miguelrsant.com.br) · [LinkedIn](https://www.linkedin.com/in/miguelrsant) · [E-mail](mailto:miguelrsant01@gmail.com)
+
+## Licença
+
+A estrutura e a formatação originais deste README estão sob a [licença MIT](LICENSE). Identidade visual, imagens e marcas conservam seus respectivos direitos.
